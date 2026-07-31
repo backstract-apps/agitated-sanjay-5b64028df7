@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agitated-sanjay-5b64028df7-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: agitated-sanjay-5b64028df7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
